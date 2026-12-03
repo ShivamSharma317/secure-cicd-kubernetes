@@ -12,6 +12,8 @@ flowchart LR
   K --> H[HTTP smoke test]
 ```
 
+The test suite covered all 29 application statements. Hosted CI rejected the initial image, then passed the remediated image with zero HIGH or CRITICAL findings in the recorded scan. [CI evidence and results](docs/results.md)
+
 ## Run the application
 
 In Ubuntu with Python 3.14 and Docker Desktop WSL integration:
