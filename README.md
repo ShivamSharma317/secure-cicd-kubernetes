@@ -57,3 +57,5 @@ The workflow uses read-only repository permissions and archives JUnit and scan r
 Use `kubectl --context kind-devops-lab rollout history deployment/health-api` to inspect revisions. If a rollout fails and a healthy predecessor was recorded, the script restores its image and reports the failed build. Once both projects finish, remove only the dedicated local kind cluster after saving evidence. See [verified results](docs/results.md) and [progress](PROGRESS.md).
 
 ![Live API documentation in the isolated Linux lab](docs/api-docs.png)
+
+For plain-language explanations, local diagnosis and cleanup, read the [operating guide](docs/operations.md).

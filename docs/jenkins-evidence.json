@@ -1,0 +1,15 @@
+﻿{
+  "date": "2026-12-03",
+  "environment": "dedicated Ubuntu 24.04 nested VM",
+  "jenkins_build": 5,
+  "result": "SUCCESS",
+  "commit": "8366119437adaa1c8bcadd17c66bed073f1cd1d6",
+  "image": "health-api:8366119437ad-5",
+  "build_duration_seconds": 789.653,
+  "tests_passed": 6,
+  "coverage_percent": 100,
+  "high_critical_findings": 0,
+  "explicit_revision_rollback_seconds": 37.987,
+  "post_rollback_http_status": 200,
+  "rollback_trials": 1
+}
