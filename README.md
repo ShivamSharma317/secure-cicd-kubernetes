@@ -55,3 +55,5 @@ The ConfigMap supplies a public service name. The optional Secret illustrates en
 The workflow uses read-only repository permissions and archives JUnit and scan reports. For Jenkins, run an authenticated local controller bound to 127.0.0.1. Use a dedicated trusted agent labeled `portfolio-local` with these tools on PATH and a kubeconfig scoped to the lab. Create a Pipeline from SCM using the Jenkinsfile and a trusted branch. Run manually first. Its image tag includes commit and build number. Docker access is privileged. Untrusted pull requests belong on isolated CI runners.
 
 Use `kubectl --context kind-devops-lab rollout history deployment/health-api` to inspect revisions. If a rollout fails and a healthy predecessor was recorded, the script restores its image and reports the failed build. Once both projects finish, remove only the dedicated local kind cluster after saving evidence. See [verified results](docs/results.md) and [progress](PROGRESS.md).
+
+![Live API documentation in the isolated Linux lab](docs/api-docs.png)
