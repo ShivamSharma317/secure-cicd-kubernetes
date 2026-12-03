@@ -33,6 +33,7 @@ if ! "${k[@]}" rollout status deployment/health-api --timeout=120s; then
   fi
   exit 1
 fi
+: > "$work/forward.log"
 "${k[@]}" port-forward service/health-api :8000 >"$work/forward.log" 2>&1 &
 forward_pid=$!
 for attempt in {1..30}; do
