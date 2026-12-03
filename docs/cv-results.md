@@ -1,4 +1,4 @@
-﻿# Verified CV statements
+# Verified CV statements
 
 Use the repository links with these statements. The repositories are private; a recruiter needs access until you choose to make them public.
 
@@ -13,4 +13,3 @@ Repositories:
 - https://github.com/ShivamSharma317/cloud-infrastructure-automation
 - https://github.com/ShivamSharma317/secure-cicd-kubernetes
 - https://github.com/ShivamSharma317/cloud-monitoring-recovery
-

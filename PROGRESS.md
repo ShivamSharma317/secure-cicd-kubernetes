@@ -1,4 +1,4 @@
-﻿# Progress
+# Progress
 
 - [x] FastAPI instrumentation and six passing tests with 100% application statement coverage.
 - [x] Pinned multi-stage runtime image, non-root HTTP service and measured image size.

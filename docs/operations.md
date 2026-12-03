@@ -1,4 +1,4 @@
-﻿# Operating the local portfolio
+# Operating the local portfolio
 
 These projects use local containers and Kubernetes. The AWS Terraform module is mock-tested only; no AWS infrastructure was provisioned.
 

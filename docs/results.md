@@ -1,4 +1,4 @@
-﻿# Verified results â€” 2026-12-02
+# Verified results â€” 2026-12-02
 
 Ubuntu WSL, Python 3.14.4, Docker Desktop Linux engine 29.9.1. One pytest run passed six tests and covered all 29 application statements. A separate disposable intentionally failing test returned exit code 1. The Python test client emitted an HTTPX deprecation warning.
 
@@ -21,4 +21,3 @@ On December 3, local Jenkins build **5** completed successfully on the dedicated
 A subsequent explicit revision test rolled out `health-api:1.0`, waited for it to be ready, ran `kubectl rollout undo`, and verified that the restored image exactly matched `health-api:8366119437ad-5`. Rollback-to-ready elapsed **37.987 seconds** in one local trial, followed by HTTP 200 from inside the cluster. Scaling, pod deletion and bad-image recovery were independently verified by the [Project 3 hosted acceptance suite](https://github.com/ShivamSharma317/cloud-monitoring-recovery/actions/runs/47107904347).
 
 Earlier local builds passed testing and scanning but failed deployment because the control plane lost leadership and etcd requests timed out under concurrent monitoring load. Monitoring was paused and leader-election timeouts adjusted before build 5. This is a resource-constrained lab, not a production availability benchmark. The hosted CI duration and VM delivery duration use different environments.
-

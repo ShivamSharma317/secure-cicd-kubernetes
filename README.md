@@ -59,3 +59,5 @@ Use `kubectl --context kind-devops-lab rollout history deployment/health-api` to
 ![Live API documentation in the isolated Linux lab](docs/api-docs.png)
 
 For plain-language explanations, local diagnosis and cleanup, read the [operating guide](docs/operations.md).
+
+See the [file guide](docs/file-guide.md) for a plain-language explanation of the code and configuration.
