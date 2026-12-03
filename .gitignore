@@ -19,3 +19,6 @@ inventory.yaml
 kubeconfig*
 *.log
 !*.example
+
+reports/
+.coverage
