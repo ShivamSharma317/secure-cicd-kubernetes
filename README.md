@@ -34,7 +34,7 @@ mkdir -p reports
 trivy image --severity HIGH,CRITICAL --exit-code 1 --format json --output reports/trivy.json health-api:1.0
 ```
 
-Inspect the scan exit status before deployment. Review affected packages, fix versions and upstream base-image updates if the gate fails. The Ubuntu command-line tools for this lab include kind 0.33.0, kubectl 1.37.2 and Trivy 0.76.2. The Dockerfile pins the official Python slim image by digest on the public ECR mirror. No AWS credentials are involved.
+Inspect the scan exit status before deployment. Review affected packages, fix versions and upstream base-image updates if the gate fails. The Ubuntu command-line tools for this lab include kind 0.33.0, kubectl 1.37.2 and Trivy 0.76.2. The Dockerfile pins separate Chainguard build and runtime images by digest. Only application dependencies and source are copied into the runtime. No AWS credentials are involved.
 
 With a passing scan, enough free space on the physical Docker disk, and the trusted local cluster:
 
